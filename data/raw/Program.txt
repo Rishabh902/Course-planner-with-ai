@@ -1,0 +1,6 @@
+Program: BSc Computer Science
+
+Requirements:
+- Complete CS101, CS201, CS301
+- Minimum 120 credits
+- At least 3 electives

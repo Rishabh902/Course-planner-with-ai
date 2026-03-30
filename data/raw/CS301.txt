@@ -1,0 +1,9 @@
+Course: CS301 - Database Systems
+
+Prerequisite:
+- CS201 (Data Structures)
+
+Description:
+This course covers SQL and indexing.
+
+

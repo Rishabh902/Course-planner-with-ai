@@ -1,0 +1,7 @@
+Course: CS101 - Introduction to Programming
+
+Prerequisite:
+- None
+
+Description:
+Basic programming concepts using Python.

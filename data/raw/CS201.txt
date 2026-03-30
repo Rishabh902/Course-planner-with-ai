@@ -1,0 +1,7 @@
+Course: CS201 - Data Structures
+
+Prerequisite:
+- CS101
+
+Description:
+Covers arrays, linked lists, stacks, queues.
